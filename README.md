@@ -18,11 +18,11 @@ A Flutter grocery shopping application that provides a simple and user-friendly 
 
 ### 🏠 Home Screen
 
-<img src="https://github.com/user-attachments/assets/5eb85f22-b5dc-4fe6-a7d7-980aaf2adbac" width="250" />
+<img src="https://github.com/user-attachments/assets/c860c3f1-b8be-4e9d-924b-7b0429864d2c" width="250" />
 
-<img src="https://github.com/user-attachments/assets/24bf8a0a-37dd-4772-9725-5ddb70dbb520" width="250" />
+<img src="https://github.com/user-attachments/assets/60afb2f7-ce80-4a53-8552-9a23910c9b2b" width="250" />
 
-<img src="https://github.com/user-attachments/assets/cf2b6341-33a2-4465-bd88-65264c568da3" width="250" />
+<img src="https://github.com/user-attachments/assets/589c922b-9eff-4b66-8000-b8c346304ff3" width="250" />
 
 ---
 
