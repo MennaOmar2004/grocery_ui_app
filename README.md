@@ -46,6 +46,10 @@ A Flutter grocery shopping application that provides a simple and user-friendly 
 
 <img src="https://github.com/user-attachments/assets/cdc5c8d3-e310-4ba7-95b5-9706d18b651e"  width="250" />
 
+**Error Dialog**
+
+<img src="https://github.com/user-attachments/assets/f9078fb6-294c-4143-9769-2af81e48db8d" width="250" />
+
 ---
 
 ### 👤 Account Screen
