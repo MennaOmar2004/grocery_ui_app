@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:grocery_app/login_screen.dart';
+import 'package:grocery_app/bottom_nav_bar_screen.dart';
+
 
 
 class GroceryApp extends StatelessWidget{
@@ -9,7 +10,7 @@ class GroceryApp extends StatelessWidget{
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: LoginScreen(),
+      home:BottomNavBarScreen(),
     );
   }
   

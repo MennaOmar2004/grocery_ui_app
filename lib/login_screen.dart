@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/home_screen.dart';
+import 'package:grocery_app/widgets/button_widget.dart';
 
 
 class LoginScreen extends StatelessWidget {
@@ -7,8 +8,7 @@ class LoginScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: SafeArea(
+    return SafeArea(
 
         child: SingleChildScrollView(
           child: Padding(
@@ -71,20 +71,10 @@ class LoginScreen extends StatelessWidget {
           
                 SizedBox(height: 30,),
           
-                InkWell(
-                  onTap: () {
-                    Navigator.push(context, MaterialPageRoute(builder: (context) => HomeScreen(),));
-                  },
-                  child: Container(
-                    padding: EdgeInsets.symmetric(vertical: 16),
-                    width: double.infinity,
-                    decoration: BoxDecoration(
-                      color: Color(0xff53B175),
-                      borderRadius: BorderRadius.circular(19),
-                    ),
-                    child: Center(child: Text("Login",style: TextStyle(fontSize: 18,fontWeight: FontWeight.w600 ,color: Colors.white),)),
-                  ),
-                ),
+                ButtonWidget(color: Color(0xff53B175), text: "login",textColor: Colors.white,
+                ontap: (){
+                  Navigator.push(context, MaterialPageRoute(builder: (context) => HomeScreen(),));
+                },),
           
                 SizedBox(height: 25,),
           
@@ -102,7 +92,6 @@ class LoginScreen extends StatelessWidget {
             ),
           ),
         ),
-      )
-    );
+      );
   }
 }

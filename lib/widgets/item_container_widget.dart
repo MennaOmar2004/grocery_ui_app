@@ -1,16 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:grocery_app/model/cart_product_model.dart';
 
 class ItemContainer extends StatelessWidget {
-  final String image;
-  final String title;
-  final String supTitle;
-   final String price;
+  final CartProductModel cartProductModel;
   const ItemContainer({
     super.key,
-    required this.image, 
-    required this.title, 
-    required this.supTitle, 
-    required this.price,
+    required this.cartProductModel 
   });
 
   @override
@@ -25,12 +20,12 @@ class ItemContainer extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Center(child: Image.asset(image)),
+          Expanded(child: Center(child: Image.asset(cartProductModel.image))),
       
           SizedBox(height: 18),
       
           Text(
-            title,
+            cartProductModel.title,
             style: TextStyle(
               fontSize: 16,
               fontWeight: FontWeight.w600,
@@ -40,7 +35,7 @@ class ItemContainer extends StatelessWidget {
           SizedBox(height: 5),
       
           Text(
-            supTitle,
+            cartProductModel.supTitle,
             style: TextStyle(
               fontSize: 16,
               fontWeight: FontWeight.w400,
@@ -54,7 +49,7 @@ class ItemContainer extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text(
-               price,
+               "\$${cartProductModel.price}",
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w600,
