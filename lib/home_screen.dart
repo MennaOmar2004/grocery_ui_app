@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/model/cart_product_model.dart';
 import 'package:grocery_app/widgets/grocery_container_widget.dart';
+import 'package:grocery_app/widgets/home_slider.dart';
 import 'package:grocery_app/widgets/item_container_widget.dart';
 import 'package:grocery_app/widgets/section_name_widget.dart';
 import 'package:grocery_app/widgets/text_field_widget.dart';
@@ -40,6 +41,10 @@ class HomeScreen extends StatelessWidget {
           
                 TextFieldWidget(),
           
+                SizedBox(height: 30),
+                
+                HomeSlider(),
+                
                 SizedBox(height: 30),
           
                 SectionName(title: "Exclusive Offer",),
