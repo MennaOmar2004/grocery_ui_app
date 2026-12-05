@@ -16,9 +16,19 @@ A Flutter grocery shopping application that provides a simple and user-friendly 
 
 ---
 
+### Splash & onboarding Screen
+
+<img src="https://github.com/user-attachments/assets/4103f164-7495-497d-8e49-6217b9869040" width="250" />
+
+<img src="https://github.com/user-attachments/assets/1ed3f523-587c-4cf5-b435-4e6abab6e834" width="250" />
+
+---
+
 ### 🏠 Home Screen
 
-<img src="https://github.com/user-attachments/assets/c860c3f1-b8be-4e9d-924b-7b0429864d2c" width="250" />
+<img src="https://github.com/user-attachments/assets/9d463ee2-4a5d-4357-b5c6-6e039286c48f" width="250" />
+
+<img src="https://github.com/user-attachments/assets/04ffd55c-a5cc-4873-8398-92bc82849e53" width="250" />
 
 <img src="https://github.com/user-attachments/assets/60afb2f7-ce80-4a53-8552-9a23910c9b2b" width="250" />
 
