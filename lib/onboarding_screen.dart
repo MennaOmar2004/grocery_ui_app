@@ -52,7 +52,7 @@ class OnboardingScreen extends StatelessWidget {
                 color: Color(0xff53B175),
                 textColor: Colors.white,
                 ontap: () {
-                  Navigator.push(context,MaterialPageRoute(builder: (context) {
+                  Navigator.pushReplacement(context,MaterialPageRoute(builder: (context) {
                     return BottomNavBarScreen();
                   },));
                 },

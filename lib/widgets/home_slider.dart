@@ -1,10 +1,16 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
+import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
-
-class HomeSlider extends StatelessWidget {
+class HomeSlider extends StatefulWidget {
   const HomeSlider({super.key});
 
+  @override
+  State<HomeSlider> createState() => _HomeSliderState();
+}
+
+class _HomeSliderState extends State<HomeSlider> {
+  int activeIndex = 0;
   @override
   Widget build(BuildContext context) {
     List<String> images = [
@@ -14,19 +20,25 @@ class HomeSlider extends StatelessWidget {
       "https://t3.ftcdn.net/jpg/05/61/74/38/360_F_561743805_lYjKg65WKPSG7bnc0CmT8lqmdrVLwf6x.jpg",
     ];
 
-    return CarouselSlider(
-      options: CarouselOptions(
-        height: 150.0,
-        viewportFraction: 1.0,
-        autoPlay: true,
-        autoPlayInterval: Duration(seconds: 3),
-      ),
+    return Stack(
+      alignment: Alignment.bottomCenter,
+      children: [
+        CarouselSlider(
+          options: CarouselOptions(
+            height: 150.0,
+            viewportFraction: 1.0,
+            autoPlay: true,
+            autoPlayInterval: Duration(seconds: 3),
+            onPageChanged: (index, reason) {
+              setState(() {
+                activeIndex = index;
+              });
+            },
+          ),
 
-      items:
-          images.map((i) {
-            return Stack(
-              children: [
-                Container(
+          items:
+              images.map((i) {
+                return Container(
                   width: MediaQuery.of(context).size.width,
                   margin: EdgeInsets.symmetric(horizontal: 5.0),
                   decoration: BoxDecoration(
@@ -36,15 +48,24 @@ class HomeSlider extends StatelessWidget {
                       fit: BoxFit.cover,
                     ),
                   ),
-                ),
-                // AnimatedSmoothIndicator(
-                //   activeIndex: 1,
-                //   count: 6,
-                //   effect: WormEffect(),
-                // ),
-              ],
-            );
-          }).toList(),
+                );
+              }).toList(),
+        ),
+
+        Padding(
+          padding: const EdgeInsets.only(bottom: 8.0),
+          child: AnimatedSmoothIndicator(
+            activeIndex: activeIndex,
+            count: images.length,
+            effect: ExpandingDotsEffect(
+              dotHeight: 8,
+              dotWidth: 8,
+              activeDotColor: Color(0xff53B175),
+              dotColor: Color(0xffD9D9D9),
+            ),
+          ),
+        ),
+      ],
     );
   }
 }
